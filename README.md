@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Kavya Agnihotri
 
-<!--
-**kavyaagnihotri/kavyaagnihotri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Class 11 Student | PCB + PHE  
+💻 Young Tech Creator | AI Tools Builder | Web Developer | Video Editor  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Website Development (HTML, CSS, WordPress, Elementor)
+- AI Tools & AI App Generation
+- Video Editing (CapCut, Premiere Pro)
+- Prompt Engineering
+- App Building (Replit, Expo, Web Apps)
+- Canva & Graphic Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Projects
+- AI Study Planner App
+- AI Learning Assistant
+- Coaching Institute Website Demo
+- Portfolio Websites
+
+## 🎯 Goals
+- Build real-world AI & web projects
+- Freelancing & internships
+- Become a tech entrepreneur
+
+📫 Contact: Add your email here
