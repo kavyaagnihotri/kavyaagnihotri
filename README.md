@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kavya Agnihotri
+# 👋 Hi, I'm Kavy Agnihotri
 
 🎓 Class 11 Student | PCB + PHE  
 💻 Young Tech Creator | AI Tools Builder | Web Developer | Video Editor  
